@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "946783237538",
+    "project_id": "mandera-rcms-6e7bb",
+    "storage_bucket": "mandera-rcms-6e7bb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:946783237538:android:760227f89d452bda2a2efb",
+        "android_client_info": {
+          "package_name": "com.example.rcms_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA_BxvYiGxHQcn_IICL2JgnZK5j-3yrwQc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
